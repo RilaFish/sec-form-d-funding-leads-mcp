@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "sec-form-d-funding-leads-hosted": {
+      "url": "https://mcp.apify.com/?tools=rilafish/sec-form-d-funding-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
+    "sec-form-d-funding-leads-stdio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:RilaFish/sec-form-d-funding-leads-mcp",
+        "--mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

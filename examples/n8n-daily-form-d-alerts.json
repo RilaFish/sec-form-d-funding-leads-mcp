@@ -1,0 +1,83 @@
+{
+  "name": "Daily SEC Form D $1M+ Funded Startup Slack Alerts",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/rilafish~sec-form-d-funding-leads-mcp/run-sync-get-dataset-items?format=json&clean=true",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer {{$env.APIFY_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"\",\n  \"lookbackDays\": 3,\n  \"excludePooledFunds\": true,\n  \"minAmountSoldUsd\": 1000000,\n  \"onlyWithPhone\": true,\n  \"onlyNew\": true,\n  \"stateKey\": \"n8n-daily-form-d-alerts\",\n  \"maxItems\": 25\n}"
+      },
+      "id": "apify-sec-form-d",
+      "name": "Fetch New SEC Form D Deals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.SLACK_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.dealBriefMarkdown }) }}"
+      },
+      "id": "slack-alert",
+      "name": "Post Deal Brief to Slack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Fetch New SEC Form D Deals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch New SEC Form D Deals": {
+      "main": [
+        [
+          {
+            "node": "Post Deal Brief to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

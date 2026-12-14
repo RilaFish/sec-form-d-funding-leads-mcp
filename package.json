@@ -1,0 +1,49 @@
+{
+  "name": "sec-form-d-funding-leads-mcp",
+  "mcpName": "io.github.RilaFish/sec-form-d-funding-leads-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP Server for real-time SEC EDGAR Form D startup funding rounds, VC deals & executive contact leads powered by Apify.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RilaFish",
+  "bin": {
+    "sec-form-d-funding-leads-mcp": "bin/cli.mjs",
+    "sec-form-d-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs --mcp",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RilaFish/sec-form-d-funding-leads-mcp.git"
+  },
+  "homepage": "https://apify.com/rilafish/sec-form-d-funding-leads-mcp",
+  "bugs": {
+    "url": "https://github.com/RilaFish/sec-form-d-funding-leads-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sec-edgar",
+    "form-d",
+    "startup-funding",
+    "vc-deals",
+    "private-placements",
+    "b2b-leads",
+    "executive-leads",
+    "apify"
+  ]
+}
