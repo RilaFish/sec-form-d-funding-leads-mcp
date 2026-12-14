@@ -8,6 +8,8 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Extract **real-time SEC EDGAR Form D private placements**, newly funded startups, VC/PE raises, Rule 506(b)/506(c) deals, **executive officers & directors**, broker-dealers (with CRD numbers), **direct issuer phone numbers**, and AI/RAG Markdown deal briefs — pure HTTP, zero proxy, `$0.004 / filing` (`$4.00 / 1,000` filings).
 
+![SEC Form D Startup Funding and VC Deal Leads MCP Preview](https://rilafish.github.io/assets/previews/sec-form-d-funding-leads-mcp-preview.png)
+
 ## Quick Start
 
 ### 1. Hosted Apify MCP (Recommended — Zero Local Install)
