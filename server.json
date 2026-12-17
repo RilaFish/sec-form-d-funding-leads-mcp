@@ -3,8 +3,17 @@
   "name": "io.github.RilaFish/sec-form-d-funding-leads-mcp",
   "title": "SEC Form D Startup Funding & VC Deal Leads MCP",
   "description": "Search SEC EDGAR Form D startup funding rounds, VC deals, executive officers & direct phone leads.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/rilafish/sec-form-d-funding-leads-mcp",
+  "icons": [
+    {
+      "src": "https://rilafish.dev/assets/icons/sec-form-d-funding-leads-mcp.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/RilaFish/sec-form-d-funding-leads-mcp",
     "source": "github"
