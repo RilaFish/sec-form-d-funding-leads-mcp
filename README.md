@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fsec--form--d--funding--leads--mcp-purple)](https://apify.com/rilafish/sec-form-d-funding-leads-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/sec-form-d-funding-leads-mcp/badges/score.svg)](https://glama.ai/mcp/servers/RilaFish/sec-form-d-funding-leads-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rilafish-sec-form-d-funding-leads-mcp-b358b33e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rilafish-sec-form-d-funding-leads-mcp-b358b33e)
+
 
 Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wrapping the hosted Apify Actor [`rilafish/sec-form-d-funding-leads-mcp`](https://apify.com/rilafish/sec-form-d-funding-leads-mcp).
 
