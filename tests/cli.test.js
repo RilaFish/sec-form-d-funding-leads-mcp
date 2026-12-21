@@ -36,7 +36,7 @@ test('parseCliArgs parses all SEC Form D CLI flags accurately', () => {
         '5000000',
         '--only-with-phone',
         '--only-new',
-        '--state-key',
+        '--state-store-name',
         'daily-ai-leads',
         '--max-items',
         '15',
@@ -57,8 +57,11 @@ test('parseCliArgs parses all SEC Form D CLI flags accurately', () => {
     assert.equal(opts.input.minOfferingAmountUsd, 5_000_000);
     assert.equal(opts.input.onlyWithPhone, true);
     assert.equal(opts.input.onlyNew, true);
-    assert.equal(opts.input.stateKey, 'daily-ai-leads');
+    assert.equal(opts.input.stateStoreName, 'daily-ai-leads');
     assert.equal(opts.input.maxItems, 15);
+
+    const legacyOpts = parseCliArgs(['--state-key', 'legacy-ai-leads']);
+    assert.equal(legacyOpts.input.stateStoreName, 'legacy-ai-leads');
 });
 
 test('handleJsonRpcMessage supports initialize, ping, tools/list, and tools/call', async () => {

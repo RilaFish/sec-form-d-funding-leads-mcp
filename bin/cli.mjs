@@ -89,10 +89,10 @@ export const TOOL_DEFINITIONS = [
                     default: false,
                     description: 'Skip filings already seen in previous runs using persistent KV state.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'seen-form-d-filings',
-                    description: 'KV-store deduplication key when onlyNew=true.',
+                    description: 'KV-store deduplication state identifier when onlyNew=true.',
                 },
                 maxItems: {
                     type: 'integer',
@@ -176,7 +176,7 @@ OPTIONS:
   --min-offering <usd>        Minimum total offering size in USD
   --only-with-phone           Keep only issuers disclosing a direct phone number
   --only-new                  Skip filings seen in earlier runs via persistent KV state
-  --state-key <key>           Deduplication state key (default: seen-form-d-filings)
+  --state-store-name <name>   Deduplication state identifier (default: seen-form-d-filings)
   --max-items <n>             Max filings to deliver (default: 10)
   --markdown                  Print dealBriefMarkdown summaries instead of raw JSON
   --help, -h                  Show this help
@@ -268,8 +268,9 @@ export function parseCliArgs(argv) {
             case '--only-new':
                 opts.input.onlyNew = true;
                 break;
+            case '--state-store-name':
             case '--state-key':
-                opts.input.stateKey = String(next() || '').trim();
+                opts.input.stateStoreName = String(next() || '').trim();
                 break;
             case '--max-items':
                 opts.input.maxItems = Math.min(500, Math.max(1, Number(next()) || 10));

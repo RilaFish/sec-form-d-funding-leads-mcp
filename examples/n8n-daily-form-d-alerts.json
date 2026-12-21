@@ -33,7 +33,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"query\": \"\",\n  \"lookbackDays\": 3,\n  \"excludePooledFunds\": true,\n  \"minAmountSoldUsd\": 1000000,\n  \"onlyWithPhone\": true,\n  \"onlyNew\": true,\n  \"stateKey\": \"n8n-daily-form-d-alerts\",\n  \"maxItems\": 25\n}"
+        "jsonBody": "{\n  \"query\": \"\",\n  \"lookbackDays\": 3,\n  \"excludePooledFunds\": true,\n  \"minAmountSoldUsd\": 1000000,\n  \"onlyWithPhone\": true,\n  \"onlyNew\": true,\n  \"stateStoreName\": \"n8n-daily-form-d-alerts\",\n  \"maxItems\": 25\n}"
       },
       "id": "apify-sec-form-d",
       "name": "Fetch New SEC Form D Deals",
