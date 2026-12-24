@@ -8,7 +8,7 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Extract **real-time SEC EDGAR Form D private placements**, newly funded startups, VC/PE raises, Rule 506(b)/506(c) deals, **executive officers & directors**, broker-dealers (with CRD numbers), **direct issuer phone numbers**, and AI/RAG Markdown deal briefs — pure HTTP, zero proxy, `$0.004 / filing` (`$4.00 / 1,000` filings).
 
-![SEC Form D Startup Funding and VC Deal Leads MCP Preview](https://rilafish.github.io/assets/previews/sec-form-d-funding-leads-mcp-preview.png)
+![SEC Form D Startup Funding and VC Deal Leads MCP Preview](https://rilafish.dev/assets/previews/sec-form-d-funding-leads-mcp-preview.png)
 
 ## Quick Start
 
@@ -97,7 +97,7 @@ View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaF
 
 ## Related B2B & Research MCP Servers
 
-Explore the full 7-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.github.io](https://rilafish.github.io/)**:
+Explore the full 7-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.dev](https://rilafish.dev/)**:
 
 | Product | Pricing | Apify Store | GitHub MCP Repo | Hosted MCP |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@ Explore the full 7-tool RilaFish MCP suite and interactive 1-click config genera
 
 ## Links & License
 
-- **Docs & Config Generator:** <https://rilafish.github.io/sec-form-d-funding-leads-mcp/>
+- **Docs & Config Generator:** <https://rilafish.dev/sec-form-d-funding-leads-mcp/>
 - **GitHub Repository:** <https://github.com/RilaFish/sec-form-d-funding-leads-mcp>
 - **Glama Directory:** <https://glama.ai/mcp/servers/RilaFish/sec-form-d-funding-leads-mcp>
 - **Apify Store Actor:** <https://apify.com/rilafish/sec-form-d-funding-leads-mcp>
